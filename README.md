@@ -14,7 +14,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0014-longest-common-prefix/) | Easy |
-## Trie
+## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0014-longest-common-prefix/) | Easy |

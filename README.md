@@ -8,6 +8,7 @@
 | [0014-longest-common-prefix](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0027-remove-element/) | Easy |
+| [0035-search-insert-position](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0035-search-insert-position/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -36,4 +37,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1791-find-center-of-star-graph](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/1791-find-center-of-star-graph/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0035-search-insert-position](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0035-search-insert-position/) | Easy |
 <!---LeetCode Topics End-->

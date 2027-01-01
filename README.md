@@ -41,4 +41,9 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0035-search-insert-position/) | Easy |
+| [0278-first-bad-version](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0278-first-bad-version/) | Easy |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->

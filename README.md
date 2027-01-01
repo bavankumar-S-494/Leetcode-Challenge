@@ -9,6 +9,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0035-search-insert-position/) | Easy |
+| [0088-merge-sorted-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -29,6 +30,7 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0027-remove-element/) | Easy |
+| [0088-merge-sorted-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0088-merge-sorted-array/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -46,4 +48,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0278-first-bad-version/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0088-merge-sorted-array/) | Easy |
 <!---LeetCode Topics End-->

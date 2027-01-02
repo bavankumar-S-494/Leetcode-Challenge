@@ -11,6 +11,7 @@
 | [0035-search-insert-position](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0035-search-insert-position/) | Easy |
 | [0088-merge-sorted-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -68,4 +69,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 <!---LeetCode Topics End-->

@@ -10,6 +10,7 @@
 | [0027-remove-element](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0035-search-insert-position/) | Easy |
 | [0088-merge-sorted-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0088-merge-sorted-array/) | Easy |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -27,6 +28,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0014-longest-common-prefix/) | Easy |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,4 +56,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0088-merge-sorted-array/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->

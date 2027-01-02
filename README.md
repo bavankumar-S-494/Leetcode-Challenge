@@ -15,11 +15,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0001-two-sum/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/0014-longest-common-prefix/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bavankumar-S-494/Leetcode-Challenge/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
